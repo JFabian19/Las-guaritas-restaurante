@@ -1,0 +1,142 @@
+{
+  "categories": [
+    {
+      "id": "patacones",
+      "name": "Patacones",
+      "description": "Platos principales con base de tostón o plátano verde crocante, rellenos con ingredientes contundentes de estilo venezolano.",
+      "image": "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "especialidades-de-la-casa",
+      "name": "Especialidades de la Casa",
+      "description": "Platos contundentes y populares de inspiración venezolana, pensados para clientes que buscan una comida completa y abundante.",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "hamburguesas-y-sandwiches",
+      "name": "Hamburguesas y Sándwiches",
+      "description": "Opciones rápidas y populares, ideales para consumo individual, con estilo casual y callejero.",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cachapas-y-arepas",
+      "name": "Cachapas y Arepas",
+      "description": "Clásicos venezolanos de maíz, pensados como platos tradicionales, familiares y altamente representativos de la identidad del negocio.",
+      "image": "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cenas",
+      "name": "Cenas",
+      "description": "Platos completos servidos con cuatro contornos, pensados como comida abundante, casera y familiar.",
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cenas-saludables",
+      "name": "Cenas Saludables",
+      "description": "Opciones más ligeras y balanceadas para clientes que buscan una alternativa saludable sin perder el sabor casero.",
+      "image": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "items": [
+    {
+      "id": "patacon-simple",
+      "category": "patacones",
+      "name": "Patacón Simple",
+      "description": "Patacón preparado con tostones, carne mechada, ensalada y salsas.",
+      "price": 18.00,
+      "image": "",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "patacon-especial",
+      "category": "patacones",
+      "name": "Patacón Especial",
+      "description": "Patacón preparado con tostones, carne mechada, ensalada, huevo, salsas, jamón y queso.",
+      "price": 24.00,
+      "image": "",
+      "labels": ["Recomendado", "Contundente"],
+      "available": true
+    },
+    {
+      "id": "cabimera",
+      "category": "especialidades-de-la-casa",
+      "name": "Cabimera",
+      "description": "Especialidad venezolana tipo comida rápida, usualmente servida con base crocante, proteínas, vegetales, queso y salsas de la casa.",
+      "price": 26.00,
+      "image": "",
+      "labels": ["Popular", "Especialidad"],
+      "available": true
+    },
+    {
+      "id": "papaloca",
+      "category": "especialidades-de-la-casa",
+      "name": "Papaloca",
+      "description": "Plato contundente a base de papas, proteína, queso, salsas y acompañamientos de la casa.",
+      "price": 22.00,
+      "image": "",
+      "labels": ["Contundente"],
+      "available": true
+    },
+    {
+      "id": "hamburguesa",
+      "category": "hamburguesas-y-sandwiches",
+      "name": "Hamburguesa",
+      "description": "Hamburguesa de la casa con pan, proteína, vegetales, queso y salsas.",
+      "price": 16.00,
+      "image": "",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "sandwich",
+      "category": "hamburguesas-y-sandwiches",
+      "name": "Sándwich",
+      "description": "Sándwich preparado con pan, proteína, vegetales, queso y salsas de la casa.",
+      "price": 14.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "cachapas",
+      "category": "cachapas-y-arepas",
+      "name": "Cachapas",
+      "description": "Cachapa venezolana preparada a base de maíz, ideal para rellenar o acompañar con queso y proteínas.",
+      "price": 20.00,
+      "image": "",
+      "labels": ["Tradicional"],
+      "available": true
+    },
+    {
+      "id": "arepas-rellenas",
+      "category": "cachapas-y-arepas",
+      "name": "Arepas Rellenas",
+      "description": "Arepas venezolanas rellenas con opciones de la casa como carne mechada, queso, jamón, huevo, ensalada y salsas.",
+      "price": 12.00,
+      "image": "",
+      "labels": ["Tradicional", "Popular"],
+      "available": true
+    },
+    {
+      "id": "cena-cuatro-contornos",
+      "category": "cenas",
+      "name": "Cena con Cuatro Contornos",
+      "description": "Cena completa acompañada de cuatro contornos de la casa.",
+      "price": 25.00,
+      "image": "",
+      "labels": ["Familiar", "Contundente"],
+      "available": true
+    },
+    {
+      "id": "cena-saludable",
+      "category": "cenas-saludables",
+      "name": "Cena Saludable",
+      "description": "Opción saludable de la casa con proteína, vegetales y acompañamientos balanceados.",
+      "price": 22.00,
+      "image": "",
+      "labels": ["Saludable", "Balanceado"],
+      "available": true
+    }
+  ]
+}
